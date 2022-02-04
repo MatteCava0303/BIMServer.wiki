@@ -1,6 +1,7 @@
 Welcome to the BIMServer wiki!
-# How to create a BIMServer...GUIDE
-1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins
+#--->COMPLETE GUIDE<---
+# How to create a BIMServer...
+1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
 2-Check that you have installed Maven otherwise follow the guide of the link
 https://maven.apache.org/guides/getting-started/windows-prerequisites.html
 3-After launching and setting the ide correctly, open the Perspective on the Window and select Other
