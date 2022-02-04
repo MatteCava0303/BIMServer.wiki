@@ -40,16 +40,16 @@ https://maven.apache.org/guides/getting-started/windows-prerequisites.html<br>
 <hr>18-Now just go to the address bar of the folders at the top and type CMD as done previously.<br>
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/17.PNG|alt=octocat]]<br>
 <hr>19-When you open the cmd you will already find yourself in the right path where you just need to type the following command "java -jar starter.jar" to start the server<br>
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/18.PNG|alt=octocat]]<br>
-<hr>20-A short loading will then begin and the following screen will open...<br>
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/19.PNG|alt=octocat]]<br>
-Clicking start starts the server<br>
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/20.PNG|alt=octocat]]<br>
-<hr>21-When it tells you that the server has been created successfully, you can click Launch Webbrowser<br>
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/21.PNG|alt=octocat]]<br>
-<hr>22-The BIMserver page will open on the browser where you can decide:<br>
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/22.PNG|alt=octocat]]<br>
--Click on BIM VIEWS, log in and then you can manage (add, view, delete) your IFC projects<br>
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/23.PNG|alt=octocat]]<br>
--Click on CONSOLE, log in at the top, and then you will have access to a "Service Interface" with various services that will allow you to manage (add, view, delete and much more) with an efficient and optimized interface.
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/24.PNG|alt=octocat]]<br>
+<hr>20-A short loading will then begin and the following screen will open...<br>
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/18.PNG|alt=octocat]]<br>
+Clicking start starts the server<br>
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/19.PNG|alt=octocat]]<br>
+<hr>21-When it tells you that the server has been created successfully, you can click Launch Webbrowser<br>
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/20.PNG|alt=octocat]]<br>
+<hr>22-The BIMserver page will open on the browser where you can decide:<br>
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/21.PNG|alt=octocat]]<br>
+-Click on BIM VIEWS, log in and then you can manage (add, view, delete) your IFC projects<br>
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/22.PNG|alt=octocat]]<br>
+-Click on CONSOLE, log in at the top, and then you will have access to a "Service Interface" with various services that will allow you to manage (add, view, delete and much more) with an efficient and optimized interface.
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/23.PNG|alt=octocat]]<br>
