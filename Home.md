@@ -1,4 +1,4 @@
-Welcome to the BIMServer wiki!
+![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.scuolatwain.it%2Fwp-content%2Fuploads%2F2016%2F06%2Fcielo-004.jpg&imgrefurl=http%3A%2F%2Fwww.scuolatwain.it%2Fperche-il-cielo-e-azzurro%2F&tbnid=P-Vz8dueSS7fpM&vet=12ahUKEwjaocih8eX1AhVR77sIHaheDiYQMygCegUIARDbAQ..i&docid=DlMC8xPKwFbePM&w=1600&h=900&q=cielo&ved=2ahUKEwjaocih8eX1AhVR77sIHaheDiYQMygCegUIARDbAQ)Welcome to the BIMServer wiki!
 
 # --->FULL GUIDE<---<br>How to create a BIMServer
 1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
