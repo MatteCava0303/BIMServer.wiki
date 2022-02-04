@@ -3,7 +3,7 @@ Welcome to the FULL GUIDE!
 # How to create a BIMServer<br>
 <hr>
 <h3>1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br> 
-[[https://github.com/MatteCava0303/BIMServer/blob/main/1.PNG]
+[[https://github.com/MatteCava0303/BIMServer/blob/main/1.PNG|alt=octocat]]
 <br>(https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-modeling-2021-12-R-win32-x86_64.zip) <br>
 <hr>2-Check that you have installed Maven otherwise follow the guide of the link<br>
 https://maven.apache.org/guides/getting-started/windows-prerequisites.html<br>
