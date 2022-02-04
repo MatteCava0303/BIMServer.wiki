@@ -1,8 +1,7 @@
-![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.scuolatwain.it%2Fwp-content%2Fuploads%2F2016%2F06%2Fcielo-004.jpg&imgrefurl=http%3A%2F%2Fwww.scuolatwain.it%2Fperche-il-cielo-e-azzurro%2F&tbnid=P-Vz8dueSS7fpM&vet=12ahUKEwjaocih8eX1AhVR77sIHaheDiYQMygCegUIARDbAQ..i&docid=DlMC8xPKwFbePM&w=1600&h=900&q=cielo&ved=2ahUKEwjaocih8eX1AhVR77sIHaheDiYQMygCegUIARDbAQ)Welcome to the BIMServer wiki!
+Welcome to the BIMServer wiki!
 
 # --->FULL GUIDE<---<br>How to create a BIMServer
 1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
-![](https://www.google.com/search?q=cielo&rlz=1C1GCEU_itIT944IT944&sxsrf=APq-WBukZNZtlL-E5UOkU24gF4SQ6ofW4A:1643972083599&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjsxcCg8eX1AhWv8rsIHZUIAyYQ_AUoAXoECAIQAw&biw=1680&bih=907&dpr=1#imgrc=P-Vz8dueSS7fpM)<br>
 2-Check that you have installed Maven otherwise follow the guide of the link<br>
 https://maven.apache.org/guides/getting-started/windows-prerequisites.html<br>
 3-After launching and setting the ide correctly, open the Perspective on the Window and select Other<br>
