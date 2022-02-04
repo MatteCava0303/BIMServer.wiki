@@ -1,8 +1,8 @@
 Welcome to the FULL GUIDE!
 
 # How to create a BIMServer<br>
-<hr>1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
-<hr>2-Check that you have installed Maven otherwise follow the guide of the link<br>
+<hr><h1>1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
+<hr><h2>2-Check that you have installed Maven otherwise follow the guide of the link<br>
 https://maven.apache.org/guides/getting-started/windows-prerequisites.html<br>
 <hr>3-After launching and setting the ide correctly, open the Perspective on the Window and select Other<br>
 <hr>4-Select the Git perspective<br>
