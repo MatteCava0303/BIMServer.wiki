@@ -1,4 +1,4 @@
-Welcome to the BIMServer wiki!
+![](E:\1.PNG)Welcome to the BIMServer wiki!
 
 # --->FULL GUIDE<---<br>How to create a BIMServer
 1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
