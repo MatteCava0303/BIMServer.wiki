@@ -13,7 +13,7 @@ https://maven.apache.org/guides/getting-started/windows-prerequisites.html<br>
 <hr>8-After loading, the BimServer project will come out on the left and you will, then have to switch to Perspective Java to be able to view and modify it<br>
 <hr>9-To run it the first time you will have to right click on BimServerJar in the left bar and press Run As and then set Java Application<br>
 <hr>10-Then you will have to select “LocalDevBimServerStarter” which will be found in the “org.bimserver” package and if you want to give it more memory just add the command “-Xmx4g” in the VM arguments in the Arguments section.<br>
-<hr>11-After pressing Run and starting the program, the eclipse console will open and compile the program. As soon as it has finished compiling, you can verify that it works correctly by going to your browser and in the address section type the following URL: http: // localhost : 8080. and you can find the interface at http: // localhost: 8080 / apps / console<br>
+<hr>11-After pressing Run and starting the program, the eclipse console will open and compile the program. As soon as it has finished compiling, you can verify that it works correctly by going to your browser and in the address section type the following URL: (http://localhost:8080) and you can find the interface at (http://localhost:8080/apps/console) <br>
 <hr>12-After stopping the run of the project on eclipse you will have to go to the BimServer folder<br>
 <hr>13-Go to the folder path above<br>
 <hr>14-Type CMD to open the command prompt<br>
