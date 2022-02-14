@@ -1,5 +1,5 @@
 Welcome to the FULL GUIDE!
-# How to create a BIMServer<br>
+# How to create a BIMServer
 <hr>
 <h3>1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/1.PNG|alt=octocat]]<br>
