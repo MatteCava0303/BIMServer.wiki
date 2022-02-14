@@ -1,6 +1,6 @@
 Welcome to the FULL GUIDE!
 # How to create a BIMServer<br>
-#<span/>
+<span/>
 <hr>
 <h3>1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/1.PNG|alt=octocat]]<br>
@@ -53,4 +53,4 @@ Clicking start starts the server<br>
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/22.PNG|alt=octocat]]<br>
 -Click on CONSOLE, log in at the top, and then you will have access to a "Service Interface" with various services that will allow you to manage (add, view, delete and much more) with an efficient and optimized interface.
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/23.PNG|alt=octocat]]<br>
-</span>
+
