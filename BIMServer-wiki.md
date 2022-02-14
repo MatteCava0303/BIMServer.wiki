@@ -1,6 +1,6 @@
 Welcome to the FULL GUIDE!
 # How to create a BIMServer<br>
-<hr ZWS >​
+<hr>
 <h3>1-Download the ECLIPSE idea from the link verifying that you correctly install all the following necessary plugins<br>
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/1.PNG|alt=octocat]]<br>
 <br>(https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-modeling-2021-12-R-win32-x86_64.zip) <br>
@@ -51,5 +51,5 @@ Clicking start starts the server<br>
 -Click on BIM VIEWS, log in and then you can manage (add, view, delete) your IFC projects<br>
 <br> [[https://github.com/MatteCava0303/BIMServer/blob/main/22.PNG|alt=octocat]]<br>
 -Click on CONSOLE, log in at the top, and then you will have access to a "Service Interface" with various services that will allow you to manage (add, view, delete and much more) with an efficient and optimized interface.
-<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/23.PNG|alt=octocat]]<br ZWS>
+<br> [[https://github.com/MatteCava0303/BIMServer/blob/main/23.PNG|alt=octocat]]<br>
 
